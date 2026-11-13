@@ -76,9 +76,9 @@ export default function CookiePolicy() {
             <h3 className="text-lg font-semibold mt-6 mb-3">Option 1: Cookie Banner</h3>
             <p>When you first visit, you'll see a cookie banner. Choose:</p>
             <ul className="list-disc pl-6 space-y-1 mb-4">
-                <li><strong>Accept</strong> — Enable analytics</li>
-                <li><strong>Decline</strong> — Disable analytics</li>
-                <li><strong>Customize</strong> — Choose specific categories</li>
+                <li><strong>Accept</strong> -  Enable analytics</li>
+                <li><strong>Decline</strong> -  Disable analytics</li>
+                <li><strong>Customize</strong> -  Choose specific categories</li>
             </ul>
 
             <h3 className="text-lg font-semibold mt-6 mb-3">Option 2: Browser Settings</h3>
@@ -105,8 +105,8 @@ export default function CookiePolicy() {
 
             <h2 className="font-serif text-2xl mt-10 mb-4">Legal Basis (GDPR)</h2>
             <ul className="list-disc pl-6 space-y-1 mb-4">
-                <li><strong>Consent</strong> (analytics cookies) — You opt in via the banner</li>
-                <li><strong>Legitimate interest</strong> (essential cookies) — Required for site function</li>
+                <li><strong>Consent</strong> (analytics cookies) -  You opt in via the banner</li>
+                <li><strong>Legitimate interest</strong> (essential cookies) -  Required for site function</li>
             </ul>
 
             <hr className="my-8 border-black/10" />

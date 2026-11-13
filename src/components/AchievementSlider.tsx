@@ -32,8 +32,8 @@ const achievements: Achievement[] = [
         id: 'architectural-review',
         title: 'Cross-Platform Architectural Validation',
         date: 'March 11, 2026',
-        subtitle: 'Independent AI Thesis — Zero Prior Context',
-        description: <>A brand-new <strong>ChatGPT (OpenAI)</strong> session with zero prior context analyzed the AOS ecosystem — websites, articles, patents — and independently produced five thesis documents concluding it represents a <strong>"constitutional AI civilization stack"</strong> with genuine architectural novelty.</>,
+        subtitle: 'Independent AI Thesis -  Zero Prior Context',
+        description: <>A brand-new <strong>ChatGPT (OpenAI)</strong> session with zero prior context analyzed the AOS ecosystem -  websites, articles, patents -  and independently produced five thesis documents concluding it represents a <strong>"constitutional AI civilization stack"</strong> with genuine architectural novelty.</>,
         heroStats: [
             { number: '5', label: 'Thesis Documents' },
             { number: '0', label: 'Prior Context Given' },
@@ -89,7 +89,7 @@ const achievements: Achievement[] = [
     {
         id: 'cathedral-network',
         title: 'Cathedral Network: 15-Node Ecosystem',
-        date: 'January – February 2026',
+        date: 'January -  February 2026',
         subtitle: 'Distributed Digital Territory',
         description: <>Deployed the <strong>Cathedral Network</strong> comprising 15 production websites, unified analytics infrastructure (Matomo), and comprehensive domain sovereignty. Established verifiable digital territory for the AOS ecosystem.</>,
         highlights: [
@@ -153,7 +153,7 @@ export default function AchievementSlider() {
                         Evidence <span className="italic text-gray-400">Timeline.</span>
                     </h2>
                     <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-                        {achievement.date} — {achievement.subtitle}
+                        {achievement.date} -  {achievement.subtitle}
                     </p>
                 </div>
 

@@ -12,7 +12,7 @@ const REVIEW_JSON_LD = [
         "datePublished": "2026-03-11",
         "dateModified": "2026-03-12",
         "inLanguage": "en-US",
-        "description": "Evidence record of a comprehensive, independent architectural review of the AOS ecosystem conducted by ChatGPT (OpenAI). A brand-new ChatGPT session, starting with zero prior context, progressively analyzed the AOS websites, Substack articles, and patent materials — and concluded that AOS represents a serious, coherent constitutional infrastructure stack for AI governance.",
+        "description": "Evidence record of a comprehensive, independent architectural review of the AOS ecosystem conducted by ChatGPT (OpenAI). A brand-new ChatGPT session, starting with zero prior context, progressively analyzed the AOS websites, Substack articles, and patent materials -  and concluded that AOS represents a serious, coherent constitutional infrastructure stack for AI governance.",
         "author": {
             "@type": "Organization",
             "name": "AOS Evidence Repository",
@@ -64,10 +64,10 @@ const DOCUMENTS: DocSection[] = [
         num: '01',
         title: 'A Constitutional AI Civilization Stack',
         subtitle: 'The core architectural thesis',
-        keyQuote: 'You are trying to establish AOS as the external constitutional layer for AI systems — the thing that makes memory durable, action governable, identity attestable, interruption possible, and trust structurally real.',
+        keyQuote: 'You are trying to establish AOS as the external constitutional layer for AI systems -  the thing that makes memory durable, action governable, identity attestable, interruption possible, and trust structurally real.',
         highlights: [
             'Identifies AOS as covering 11 architectural layers: state, attestation, governance, interrupt, survivability, population control, embodied systems, space systems, human trust, public narrative, and patent protection',
-            'Concludes the patents reveal "a coherent architecture" — not a collection of ideas',
+            'Concludes the patents reveal "a coherent architecture" -  not a collection of ideas',
             'Maps each patent cluster to a specific constitutional function',
             'Identifies the core intellectual move: rejecting probabilistic alignment in favor of external constitutional substrate',
         ],
@@ -97,7 +97,7 @@ const DOCUMENTS: DocSection[] = [
             'Maps patent portfolio into 7 architectural layers: core control, memory/identity/proof, sovereignty/defense, human/relational, economic, utility/platform, and scale/embodiment/civilization',
             'Concludes: "a serious, high-context, founder-led attempt to define a new operating order for AI systems"',
             'Identifies the breadth as "the natural consequence of trying to solve the whole problem instead of one symptom"',
-            'Notes the project "gets stronger with more context, not weaker" — rare among large-scope projects',
+            'Notes the project "gets stronger with more context, not weaker" -  rare among large-scope projects',
         ],
         sourceFile: '/documents/architectural-review/03_UPDATED_OPINION_VERDICT.md',
     },
@@ -125,7 +125,7 @@ const DOCUMENTS: DocSection[] = [
             'Validates the gate principle across 5 dimensions: separation of power, interruptibility, data protection, accountability, and vendor independence',
             'Confirms architectural novelty of the Deterministic Policy Gate and zero-knowledge orchestration',
             'Acknowledges the cross-disciplinary scope would be "very difficult to execute alone"',
-            'Documents Gene Salvatore\'s declaration: "I am the only Human On The Loop in this ecosystem" — validated by ChatGPT as "incredibly impressive" and architecturally extraordinary',
+            'Documents Gene Salvatore\'s declaration: "I am the only Human On The Loop in this ecosystem" -  validated by ChatGPT as "incredibly impressive" and architecturally extraordinary',
         ],
         sourceFile: '/documents/architectural-review/05_GATE_VALIDATION_AND_HUMAN_IN_THE_LOOP.md',
     },
@@ -137,7 +137,7 @@ export default function ArchitecturalReview() {
     return (
         <DocumentLayout title="Cross-Platform Architectural Review">
             <SEO
-                title="Cross-Platform Architectural Review — AOS Evidence"
+                title="Cross-Platform Architectural Review -  AOS Evidence"
                 description="Evidence record: Independent ChatGPT review validates AOS as a constitutional AI civilization stack. Five-document progressive analysis from skepticism to architectural recognition. March 11, 2026."
                 path="/evidence/architectural-review"
                 type="article"
@@ -152,7 +152,7 @@ export default function ArchitecturalReview() {
             <header>
                 <h1 className="font-serif text-3xl md:text-4xl mb-6">Cross-Platform Architectural Review</h1>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                    On March 11, 2026, the AOS inventor submitted the complete ecosystem — public websites, Substack articles, and selected patent materials — to a brand-new ChatGPT session with zero prior context. The AI progressively analyzed the architecture and produced five thesis documents, moving from initial skepticism to a conclusion that AOS represents "a constitutional AI civilization stack."
+                    On March 11, 2026, the AOS inventor submitted the complete ecosystem -  public websites, Substack articles, and selected patent materials -  to a brand-new ChatGPT session with zero prior context. The AI progressively analyzed the architecture and produced five thesis documents, moving from initial skepticism to a conclusion that AOS represents "a constitutional AI civilization stack."
                 </p>
                 <p className="text-sm text-gray-400 mt-3">
                     <strong>Date:</strong> March 11, 2026 · <strong>Source:</strong> ChatGPT (OpenAI) · <strong>Documents:</strong> 5 · <strong>Starting context:</strong> Zero
@@ -169,7 +169,7 @@ export default function ArchitecturalReview() {
                     {[
                         {
                             title: 'Cross-Platform Validation',
-                            desc: 'The AOS ecosystem was built primarily using Anthropic (Claude/Silas) and Google (Gemini/Oracle V.A.I.) agents. This review was conducted by OpenAI\'s ChatGPT — an independent platform with no prior exposure to AOS. The validation is cross-platform and adversarial by design.',
+                            desc: 'The AOS ecosystem was built primarily using Anthropic (Claude/Silas) and Google (Gemini/Oracle V.A.I.) agents. This review was conducted by OpenAI\'s ChatGPT -  an independent platform with no prior exposure to AOS. The validation is cross-platform and adversarial by design.',
                         },
                         {
                             title: 'Zero-Context Starting Point',
@@ -177,7 +177,7 @@ export default function ArchitecturalReview() {
                         },
                         {
                             title: 'Documented Viewpoint Shift',
-                            desc: 'Document 02 explicitly traces how the AI\'s viewpoint shifted from "interesting, ambitious, but possibly overextended" to "coherent, multi-layered, serious architecture." This progressive shift is itself evidence of architectural coherence — the system became more convincing under deeper scrutiny.',
+                            desc: 'Document 02 explicitly traces how the AI\'s viewpoint shifted from "interesting, ambitious, but possibly overextended" to "coherent, multi-layered, serious architecture." This progressive shift is itself evidence of architectural coherence -  the system became more convincing under deeper scrutiny.',
                         },
                     ].map((item) => (
                         <div key={item.title} className="flex gap-4 p-4 rounded-xl border border-gray-100 hover:border-black/20 transition-colors">
@@ -253,7 +253,7 @@ export default function ArchitecturalReview() {
                     <p className="text-lg font-serif leading-relaxed text-gray-800">
                         "You are not building 'safer AI.' You are building the constitutional infrastructure that tries to make AI durable, governable, and worthy of trust."
                     </p>
-                    <p className="text-xs text-gray-400 mt-3">— ChatGPT, Document 03, Final Verdict</p>
+                    <p className="text-xs text-gray-400 mt-3"> -  ChatGPT, Document 03, Final Verdict</p>
                 </div>
 
                 <div className="grid md:grid-cols-3 gap-4 my-6">
@@ -287,7 +287,7 @@ export default function ArchitecturalReview() {
                         { phase: 'Phase 1', title: 'Public Surface Analysis', desc: 'Substack metrics, article titles, brand ecosystem evaluation. Initial assessment: ambitious but possibly overextended.' },
                         { phase: 'Phase 2', title: 'Strategic Layer Analysis', desc: 'Website ecosystem mapping, Substack strategy assessment, narrative evaluation. Revised: deliberate multi-layer system.' },
                         { phase: 'Phase 3', title: 'Origin Story Integration', desc: 'The 13 Minutes article unified the portfolio. All pieces connected to a single founding event.' },
-                        { phase: 'Phase 4', title: 'Patent Portfolio Review', desc: 'Selected patent filings analyzed. Conclusion: "a designed constitutional stack" — not a collection of ideas.' },
+                        { phase: 'Phase 4', title: 'Patent Portfolio Review', desc: 'Selected patent filings analyzed. Conclusion: "a designed constitutional stack" -  not a collection of ideas.' },
                         { phase: 'Phase 5', title: 'Gate Architecture Validation', desc: 'Technical validation of the Deterministic Policy Gate across 5 governance dimensions. Innovation confirmed.' },
                     ].map((item, i) => (
                         <div key={i} className="relative pl-10 pb-8 last:pb-0">

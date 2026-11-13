@@ -28,7 +28,7 @@ const heroSlides: {
         {
             badge: 'Legal Framework',
             title: <>Open Source for Peace.<br /><span className="italic text-gray-500">Closed Forever to Harm.</span></>,
-            description: 'The AOS Humanitarian License v1.0.1 — an irrevocable open-source license permanently restricting AI to peaceful civilian use. 40 prohibited categories. Mandatory copyleft. Patent-backed enforcement.',
+            description: 'The AOS Humanitarian License v1.0.1 -  an irrevocable open-source license permanently restricting AI to peaceful civilian use. 40 prohibited categories. Mandatory copyleft. Patent-backed enforcement.',
             stats: [
                 { value: '40', label: 'Prohibited Categories' },
                 { value: '0', label: 'Military Exceptions' },
@@ -40,7 +40,7 @@ const heroSlides: {
         {
             badge: 'Vendor Agnostic',
             title: <>Governance That Works<br /><span className="italic text-gray-500">With Any AI Platform.</span></>,
-            description: 'The AOS Constitutional Governance Skill for OpenClaw — published February 1, 2026. The first reference implementation proving deterministic governance integrates with real-world agentic infrastructure.',
+            description: 'The AOS Constitutional Governance Skill for OpenClaw -  published February 1, 2026. The first reference implementation proving deterministic governance integrates with real-world agentic infrastructure.',
             stats: [
                 { value: '15', label: 'Public Commits' },
                 { value: 'Feb 1', label: 'Published Date' },
@@ -52,7 +52,7 @@ const heroSlides: {
         {
             badge: 'Cross-Platform Validation',
             title: <>Independent Review.<br /><span className="italic text-gray-500">Architectural Recognition.</span></>,
-            description: 'A brand-new ChatGPT session analyzed the AOS ecosystem from zero context — websites, articles, and patents — and concluded it represents a "constitutional AI civilization stack."',
+            description: 'A brand-new ChatGPT session analyzed the AOS ecosystem from zero context -  websites, articles, and patents -  and concluded it represents a "constitutional AI civilization stack."',
             stats: [
                 { value: '5', label: 'Thesis Documents' },
                 { value: '0', label: 'Prior Context' },
@@ -130,7 +130,7 @@ export default function HomePage() {
                             <a href="#verification" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-sm font-medium text-gray-700 hover:text-black transition-colors border-b border-black/5">Verification</a>
                             <a href="#about" onClick={() => setMobileMenuOpen(false)} className="block py-3 text-sm font-medium text-gray-700 hover:text-black transition-colors border-b border-black/5">About</a>
 
-                            {/* Sitemap pages — organized by category */}
+                            {/* Sitemap pages -  organized by category */}
                             <div className="pt-4 pb-2">
                                 <div className="text-[10px] font-mono uppercase tracking-widest text-gray-400 mb-2">Evidence Documents</div>
                                 <Link to="/audit/what-we-built" onClick={() => setMobileMenuOpen(false)} className="block py-2 text-sm text-gray-500 hover:text-black transition-colors">What We Built</Link>
@@ -173,7 +173,7 @@ export default function HomePage() {
                 )}
             </nav>
 
-            {/* HERO — Sliding */}
+            {/* HERO -  Sliding */}
             <section className="relative pt-32 pb-24 px-6 md:px-12 lg:px-24">
                 <div className="max-w-4xl mx-auto space-y-8">
                     <div key={heroSlide} className="space-y-8 animate-fade-in-up">
@@ -237,7 +237,7 @@ export default function HomePage() {
             <section className="py-16 bg-gray-900 text-white">
                 <div className="max-w-4xl mx-auto px-6">
                     <div className="space-y-6">
-                        <div className="text-xs font-mono uppercase tracking-wider text-gray-400">Canonical Anchor — Cite This</div>
+                        <div className="text-xs font-mono uppercase tracking-wider text-gray-400">Canonical Anchor -  Cite This</div>
                         <div className="grid md:grid-cols-3 gap-6">
                             <div>
                                 <div className="text-xs text-gray-400 mb-1 font-mono">Evidence Release</div>
@@ -278,7 +278,7 @@ export default function HomePage() {
 
                     <div className="grid md:grid-cols-3 gap-4 pt-4">
                         <div className="p-5 rounded-xl border border-gray-200 bg-white">
-                            <div className="font-bold text-sm mb-1">Dec 31, 2025 – Jan 2026</div>
+                            <div className="font-bold text-sm mb-1">Dec 31, 2025 -  Jan 2026</div>
                             <div className="text-sm text-gray-500">Constitutional Gate v1.0 developed</div>
                         </div>
                         <div className="p-5 rounded-xl bg-gray-900 text-white">
@@ -379,12 +379,12 @@ export default function HomePage() {
                     <div className="space-y-0 relative">
                         <div className="absolute left-3 top-2 bottom-2 w-px bg-gray-200" />
                         {[
-                            { date: 'Dec 31, 2025', title: 'Initial Discovery', desc: 'Deterministic agent state reconstruction protocol invented — first tamper-evident AI identity verification', highlight: false },
+                            { date: 'Dec 31, 2025', title: 'Initial Discovery', desc: 'Deterministic agent state reconstruction protocol invented -  first tamper-evident AI identity verification', highlight: false },
                             { date: 'Jan 10, 2026', title: 'Patent Applications Filed', desc: 'Provisional patents for constitutional AI governance (AOS-015, AOS-120)', highlight: true },
                             { date: 'Jan 21, 2026', title: 'Industry Convergence', desc: 'Anthropic, OpenAI, Google announce constitutional AI frameworks', highlight: false },
-                            { date: 'Feb 1, 2026', title: 'OpenClaw Governance Skill', desc: 'First constitutional governance integration for an open-source agentic platform — publicly published', highlight: true },
+                            { date: 'Feb 1, 2026', title: 'OpenClaw Governance Skill', desc: 'First constitutional governance integration for an open-source agentic platform -  publicly published', highlight: true },
                             { date: 'Feb 5, 2026', title: 'ChatGPT Security Audit', desc: 'First AI-to-AI collaboration, 36 vulnerabilities fixed, production approved', highlight: true },
-                            { date: 'Feb 6, 2026', title: 'Public Evidence Release', desc: 'Complete transparency — All evidence published and verifiable', highlight: true },
+                            { date: 'Feb 6, 2026', title: 'Public Evidence Release', desc: 'Complete transparency -  All evidence published and verifiable', highlight: true },
                             { date: 'Mar 11, 2026', title: 'Cross-Platform Architectural Review', desc: 'ChatGPT independently validates AOS as "constitutional AI civilization stack" from zero prior context', highlight: true },
                         ].map((item, i) => (
                             <div key={i} className="relative pl-10 pb-10 last:pb-0">

@@ -19,7 +19,7 @@ const THESIS_DOCS: ThesisDocument[] = [
         num: '01',
         title: 'A Constitutional AI Civilization Stack',
         shortTitle: 'Architectural Thesis',
-        subtitle: 'The core architectural thesis — 11 layers identified',
+        subtitle: 'The core architectural thesis -  11 layers identified',
         date: 'March 11, 2026',
         mdFile: '/documents/architectural-review/01_AI_ARCHITECTURAL_THESIS_MAR_11.md',
     },
@@ -83,7 +83,7 @@ function MarkdownRenderer({ content }: { content: string }) {
             .replace(/^\* (.+)$/gm, '<li class="ml-6 text-gray-700 leading-relaxed list-disc">$1</li>')
             // Blockquotes
             .replace(/^> (.+)$/gm, '<blockquote class="border-l-4 border-black pl-4 italic text-gray-700 my-4">$1</blockquote>')
-            // Paragraphs — wrap non-tagged lines
+            // Paragraphs -  wrap non-tagged lines
             .split('\n')
             .map(line => {
                 const trimmed = line.trim();
@@ -143,9 +143,9 @@ export default function ThesisReader() {
     }, [activeDoc]);
 
     return (
-        <DocumentLayout title={`${currentDoc.title} — Thesis Documents`}>
+        <DocumentLayout title={`${currentDoc.title} -  Thesis Documents`}>
             <SEO
-                title={`${currentDoc.title} — Architectural Thesis Documents`}
+                title={`${currentDoc.title} -  Architectural Thesis Documents`}
                 description={`Full text of thesis document ${currentDoc.num}: ${currentDoc.subtitle}. Part of the independent ChatGPT architectural review of the AOS ecosystem, conducted March 11, 2026, with zero prior context.`}
                 path={`/evidence/thesis-documents?doc=${activeDoc}`}
                 type="article"

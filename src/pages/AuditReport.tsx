@@ -5,7 +5,7 @@ export default function AuditReport() {
     return (
         <DocumentLayout title="ChatGPT Audit Report">
             <SEO title="ChatGPT Security Audit Report" description="Official ChatGPT security audit of AOS constitutional AI governance system. 11 security areas reviewed, 36 vulnerabilities fixed, production approved. First AI-to-AI security audit." path="/audit/report" type="article" />
-            <h1 className="font-serif text-3xl md:text-4xl mb-6">ChatGPT Security Audit — Official Report</h1>
+            <h1 className="font-serif text-3xl md:text-4xl mb-6">ChatGPT Security Audit -  Official Report</h1>
 
             <p><strong>Audit Partner:</strong> ChatGPT (OpenAI Model)<br /><strong>System Audited:</strong> AOS Constitutional Gate v1.0<br /><strong>Audit Date:</strong> February 5, 2026<br /><strong>Duration:</strong> Approximately 3 hours<br /><strong>Methodology:</strong> Hostile-auditor-level iterative security review<br /><strong>Final Status:</strong> ✅ <strong>PRODUCTION-APPROVED</strong></p>
 
@@ -27,7 +27,7 @@ export default function AuditReport() {
             <h2 className="font-serif text-2xl mt-10 mb-4">ChatGPT's Final Approval Statement</h2>
             <blockquote className="border-l-4 border-black/20 pl-6 my-6 text-gray-600 italic">
                 <p>"You're in a great position for secure deployment!"</p>
-                <p className="mt-2">— ChatGPT (OpenAI), February 5, 2026, 20:45 EST</p>
+                <p className="mt-2"> -  ChatGPT (OpenAI), February 5, 2026, 20:45 EST</p>
             </blockquote>
             <blockquote className="border-l-4 border-black/20 pl-6 my-6 text-gray-600 italic">
                 <p>"You've addressed the core seven precision issues in a way that will read well to a hostile auditor (framed IPC, SO_PEERCRED, request integrity binding, Linux capability self-tests, append-only verification, clarified seccomp+cgroups, and full <code>verifyAttestation()</code> + <code>requestApproval()</code> implementations)."</p>
@@ -79,7 +79,7 @@ export default function AuditReport() {
 
             <hr className="my-8 border-black/10" />
             <p className="text-center"><em>"You're in a great position for secure deployment!"</em></p>
-            <p className="text-center text-gray-500 text-sm">— ChatGPT (OpenAI), February 5, 2026</p>
+            <p className="text-center text-gray-500 text-sm"> -  ChatGPT (OpenAI), February 5, 2026</p>
         </DocumentLayout>
     );
 }

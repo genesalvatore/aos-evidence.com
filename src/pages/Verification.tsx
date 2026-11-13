@@ -7,7 +7,7 @@ export default function Verification() {
             <SEO title="How to Verify AI Governance Evidence" description="Step-by-step guide to independently verify AOS constitutional AI governance claims. Git-based cryptographic verification, timeline auditing, and falsifiability testing." path="/verification" />
             <h1 className="font-serif text-3xl md:text-4xl mb-6">How to Verify This Evidence</h1>
 
-            <p>This page explains <strong>how to independently verify</strong> every claim made in the AOS Evidence Repository. We designed this repository to be <strong>trustless</strong> — you don't need to trust us, you can verify everything yourself.</p>
+            <p>This page explains <strong>how to independently verify</strong> every claim made in the AOS Evidence Repository. We designed this repository to be <strong>trustless</strong> -  you don't need to trust us, you can verify everything yourself.</p>
 
             <hr className="my-8 border-black/10" />
 
@@ -50,10 +50,10 @@ git diff <first-commit>..<latest-commit> -- <filename>`}</code></pre>
             <h3 className="text-lg font-semibold mt-6 mb-3">3. Cross-Reference External Sources</h3>
             <p><strong>What to check:</strong></p>
             <ul className="list-disc pl-6 space-y-1 mb-4">
-                <li><strong>Industry announcements</strong> — Compare our commit dates to public announcements</li>
-                <li><strong>Patent filings</strong> — Verify our provisional patent dates (filed January 10, 2026)</li>
-                <li><strong>GitHub API</strong> — Use GitHub's API to independently verify push timestamps</li>
-                <li><strong>Web archives</strong> — Check Wayback Machine for our public pages</li>
+                <li><strong>Industry announcements</strong> -  Compare our commit dates to public announcements</li>
+                <li><strong>Patent filings</strong> -  Verify our provisional patent dates (filed January 10, 2026)</li>
+                <li><strong>GitHub API</strong> -  Use GitHub's API to independently verify push timestamps</li>
+                <li><strong>Web archives</strong> -  Check Wayback Machine for our public pages</li>
             </ul>
 
             <h3 className="text-lg font-semibold mt-6 mb-3">4. Git Integrity Verification</h3>
@@ -71,10 +71,10 @@ git log --show-signature`}</code></pre>
 
             <h2 className="font-serif text-2xl mt-10 mb-4">What We Cannot Fake</h2>
             <ol className="list-decimal pl-6 space-y-2 mb-4">
-                <li><strong>Git commit timestamps</strong> — While author dates can be set manually, GitHub's push timestamps are server-side and cannot be manipulated</li>
-                <li><strong>GitHub push events</strong> — The GitHub Events API records when pushes happen, independently of commit dates</li>
-                <li><strong>Commit hash chains</strong> — Each commit hash includes the parent hash, creating a tamper-evident chain</li>
-                <li><strong>External references</strong> — Industry announcements, news articles, and third-party timestamps cannot be retroactively modified</li>
+                <li><strong>Git commit timestamps</strong> -  While author dates can be set manually, GitHub's push timestamps are server-side and cannot be manipulated</li>
+                <li><strong>GitHub push events</strong> -  The GitHub Events API records when pushes happen, independently of commit dates</li>
+                <li><strong>Commit hash chains</strong> -  Each commit hash includes the parent hash, creating a tamper-evident chain</li>
+                <li><strong>External references</strong> -  Industry announcements, news articles, and third-party timestamps cannot be retroactively modified</li>
             </ol>
 
             <hr className="my-8 border-black/10" />
@@ -93,7 +93,7 @@ git log --show-signature`}</code></pre>
                 <p className="font-mono text-sm"><strong>Initial:</strong> 8c685ee</p>
                 <p className="font-mono text-sm"><strong>Correction:</strong> aaffd3c</p>
                 <p className="font-mono text-sm"><strong>Path:</strong> EVIDENCE/chatgpt_security_audit_feb_5_2026/</p>
-                <p className="text-sm text-gray-600 mt-2">12 documents, 9,323 insertions — the complete record of the world's first AI-to-AI security audit of constitutional governance.</p>
+                <p className="text-sm text-gray-600 mt-2">12 documents, 9,323 insertions -  the complete record of the world's first AI-to-AI security audit of constitutional governance.</p>
             </div>
 
             <hr className="my-8 border-black/10" />
@@ -132,7 +132,7 @@ git log --show-signature`}</code></pre>
                     </li>
                 ))}
             </ul>
-            <p className="text-sm text-gray-500"><strong>Time required:</strong> 1–2 hours for thorough verification</p>
+            <p className="text-sm text-gray-500"><strong>Time required:</strong> 1 - 2 hours for thorough verification</p>
 
             <hr className="my-8 border-black/10" />
             <p className="text-center font-semibold">Remember: We designed this repository to BE verifiable.<br />If you can't verify our claims, we failed our mission.</p>

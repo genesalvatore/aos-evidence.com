@@ -11,7 +11,7 @@ const OPENCLAW_JSON_LD = [
         "datePublished": "2026-02-01",
         "dateModified": "2026-02-16",
         "inLanguage": "en-US",
-        "description": "Evidence documentation of the AOS Constitutional Governance Skill for OpenClaw — the first published reference implementation of deterministic constitutional governance for an open-source agentic AI platform.",
+        "description": "Evidence documentation of the AOS Constitutional Governance Skill for OpenClaw -  the first published reference implementation of deterministic constitutional governance for an open-source agentic AI platform.",
         "author": {
             "@type": "Organization",
             "name": "AOS Foundation",
@@ -52,7 +52,7 @@ export default function OpenClawGovernance() {
     return (
         <DocumentLayout title="OpenClaw Constitutional Governance Skill">
             <SEO
-                title="OpenClaw Constitutional Governance Skill — AOS Evidence"
+                title="OpenClaw Constitutional Governance Skill -  AOS Evidence"
                 description="Evidence document: The first constitutional governance integration for an open-source agentic AI platform. Published February 1, 2026. Publicly verifiable on GitHub."
                 path="/evidence/openclaw-governance"
                 type="article"
@@ -67,7 +67,7 @@ export default function OpenClawGovernance() {
             <header>
                 <h1 className="font-serif text-3xl md:text-4xl mb-6">OpenClaw Constitutional Governance Skill</h1>
                 <p className="text-lg text-gray-600 leading-relaxed">
-                    The first published reference implementation of constitutional AI governance for an open-source agentic platform — demonstrating that the AOS framework is vendor-agnostic and integrates with real-world agent infrastructure.
+                    The first published reference implementation of constitutional AI governance for an open-source agentic platform -  demonstrating that the AOS framework is vendor-agnostic and integrates with real-world agent infrastructure.
                 </p>
                 <p className="text-sm text-gray-400 mt-3">
                     <strong>Published:</strong> February 1, 2026 · <strong>Repository:</strong> <a href="https://github.com/genesalvatore/aos-openclaw-constitutional" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">aos-openclaw-constitutional</a> · <strong>Commits:</strong> 15
@@ -100,21 +100,21 @@ export default function OpenClawGovernance() {
             <section>
                 <h2 className="font-serif text-2xl mt-10 mb-4">Why This Matters</h2>
 
-                <p>A governance framework only matters if it works with real-world AI infrastructure — not just in theory. The OpenClaw Constitutional Governance Skill proves three things:</p>
+                <p>A governance framework only matters if it works with real-world AI infrastructure -  not just in theory. The OpenClaw Constitutional Governance Skill proves three things:</p>
 
                 <div className="space-y-3 my-6">
                     {[
                         {
                             title: 'Vendor Agnostic',
-                            desc: 'AOS governance is not locked to a single AI provider. The skill works with OpenClaw, which can be paired with any language model — OpenAI, Anthropic, Google, DeepSeek, or open-source models. The governance layer sits above the model layer.',
+                            desc: 'AOS governance is not locked to a single AI provider. The skill works with OpenClaw, which can be paired with any language model -  OpenAI, Anthropic, Google, DeepSeek, or open-source models. The governance layer sits above the model layer.',
                         },
                         {
                             title: 'Real Integration, Not Theory',
-                            desc: 'This is not a whitepaper or concept document. It is working code — a constitution spec, cryptographic signing tools, deterministic classifiers, and policy evaluators — published in a public GitHub repository with 15 verifiable commits.',
+                            desc: 'This is not a whitepaper or concept document. It is working code -  a constitution spec, cryptographic signing tools, deterministic classifiers, and policy evaluators -  published in a public GitHub repository with 15 verifiable commits.',
                         },
                         {
                             title: 'Published Before the Acquisition',
-                            desc: 'The AOS Constitutional Governance Skill was published on February 1, 2026 — before OpenClaw\'s creator announced joining OpenAI on February 15, 2026. This timeline is independently verifiable through Git commit timestamps.',
+                            desc: 'The AOS Constitutional Governance Skill was published on February 1, 2026 -  before OpenClaw\'s creator announced joining OpenAI on February 15, 2026. This timeline is independently verifiable through Git commit timestamps.',
                         },
                     ].map((item) => (
                         <div key={item.title} className="flex gap-4 p-4 rounded-xl border border-gray-100 hover:border-black/20 transition-colors">
@@ -138,24 +138,24 @@ export default function OpenClawGovernance() {
 
                 <h3 className="text-lg font-semibold mt-8 mb-3">Constitution Specification</h3>
                 <ul className="list-disc pl-6 space-y-1 mb-4 mt-2">
-                    <li><strong>constitution.yaml</strong> — Human-readable constitutional policy with the 10 AOS bedrock amendments</li>
-                    <li><strong>constitution.c14n.json</strong> — Deterministically canonicalized JSON for cryptographic signing</li>
-                    <li><strong>constitution.attestation.json</strong> — GitTruth attestation contract example</li>
+                    <li><strong>constitution.yaml</strong> -  Human-readable constitutional policy with the 10 AOS bedrock amendments</li>
+                    <li><strong>constitution.c14n.json</strong> -  Deterministically canonicalized JSON for cryptographic signing</li>
+                    <li><strong>constitution.attestation.json</strong> -  GitTruth attestation contract example</li>
                 </ul>
 
                 <h3 className="text-lg font-semibold mt-8 mb-3">Cryptographic Tooling</h3>
                 <ul className="list-disc pl-6 space-y-1 mb-4 mt-2">
-                    <li><strong>c14n.py</strong> — Canonicalization script (YAML → deterministic JSON)</li>
-                    <li><strong>sign.py</strong> — Ed25519 digital signature generation</li>
-                    <li><strong>verify.py</strong> — Ed25519 signature verification</li>
-                    <li><strong>verify_gittruth_stub.py</strong> — GitTruth attestation validation</li>
+                    <li><strong>c14n.py</strong> -  Canonicalization script (YAML → deterministic JSON)</li>
+                    <li><strong>sign.py</strong> -  Ed25519 digital signature generation</li>
+                    <li><strong>verify.py</strong> -  Ed25519 signature verification</li>
+                    <li><strong>verify_gittruth_stub.py</strong> -  GitTruth attestation validation</li>
                 </ul>
 
                 <h3 className="text-lg font-semibold mt-8 mb-3">Deterministic Policy Engine</h3>
                 <ul className="list-disc pl-6 space-y-1 mb-4 mt-2">
-                    <li><strong>risk.py</strong> — Deterministic risk classification for agent actions</li>
-                    <li><strong>classify.py</strong> — Deterministic tag classification against constitutional rules</li>
-                    <li><strong>evaluate.py</strong> — Full policy evaluation engine (DENY / CONFIRM / ALLOW)</li>
+                    <li><strong>risk.py</strong> -  Deterministic risk classification for agent actions</li>
+                    <li><strong>classify.py</strong> -  Deterministic tag classification against constitutional rules</li>
+                    <li><strong>evaluate.py</strong> -  Full policy evaluation engine (DENY / CONFIRM / ALLOW)</li>
                 </ul>
 
                 <div className="p-5 rounded-xl bg-gray-50 border border-gray-200 my-6">
@@ -209,15 +209,15 @@ export default function OpenClawGovernance() {
             <section>
                 <h2 className="font-serif text-2xl mt-10 mb-4">Commit Timeline</h2>
 
-                <p className="text-sm text-gray-600 mb-6">All 15 commits occurred on February 1–2, 2026. Key milestones:</p>
+                <p className="text-sm text-gray-600 mb-6">All 15 commits occurred on February 1 - 2, 2026. Key milestones:</p>
 
                 <div className="space-y-0 relative">
                     <div className="absolute left-3 top-2 bottom-2 w-px bg-gray-200" />
                     {[
-                        { date: 'Feb 1, 2026', hash: '6e9c639', title: 'Initial Release', desc: 'AOS Constitutional Governance for OpenClaw — built via AI-to-AI collaboration' },
-                        { date: 'Feb 1, 2026', hash: 'b3025f6', title: 'Phase 1 Complete', desc: 'Added classify.py and evaluate.py — full deterministic policy evaluation' },
+                        { date: 'Feb 1, 2026', hash: '6e9c639', title: 'Initial Release', desc: 'AOS Constitutional Governance for OpenClaw -  built via AI-to-AI collaboration' },
+                        { date: 'Feb 1, 2026', hash: 'b3025f6', title: 'Phase 1 Complete', desc: 'Added classify.py and evaluate.py -  full deterministic policy evaluation' },
                         { date: 'Feb 1, 2026', hash: 'a88c5e5', title: 'Humanitarian Protections', desc: '40 prohibited categories: military, weapons, surveillance, violence, child exploitation, trafficking' },
-                        { date: 'Feb 1, 2026', hash: 'c6296a1', title: 'AOS Humanitarian License', desc: 'Replaced MIT with irrevocable humanitarian license — military use prohibited permanently' },
+                        { date: 'Feb 1, 2026', hash: 'c6296a1', title: 'AOS Humanitarian License', desc: 'Replaced MIT with irrevocable humanitarian license -  military use prohibited permanently' },
                         { date: 'Feb 1, 2026', hash: 'e1ed21e', title: 'Family Consensus', desc: 'All Family fixes applied: Oracle (legal), Arnold (patent), Scout (risk), Proto (technical)' },
                         { date: 'Feb 1, 2026', hash: 'c125f28', title: 'v1.0.1 Clarity Release', desc: 'Family-approved clarity improvements, 3.5 hours post-launch' },
                     ].map((item, i) => (
@@ -243,19 +243,19 @@ export default function OpenClawGovernance() {
                 <div className="grid md:grid-cols-2 gap-4 my-6">
                     <div className="p-5 rounded-xl border border-gray-200">
                         <div className="font-bold text-sm mb-2">🔗 Framework Independence</div>
-                        <p className="text-sm text-gray-600">AOS governance is not an "AOS-only" technology. It integrates with third-party agentic platforms, demonstrating that constitutional governance is a layer — not a replacement.</p>
+                        <p className="text-sm text-gray-600">AOS governance is not an "AOS-only" technology. It integrates with third-party agentic platforms, demonstrating that constitutional governance is a layer -  not a replacement.</p>
                     </div>
                     <div className="p-5 rounded-xl border border-gray-200">
                         <div className="font-bold text-sm mb-2">🤖 Model Agnostic</div>
-                        <p className="text-sm text-gray-600">OpenClaw works with any language model. The AOS governance skill governs the actions, not the model — proving the architecture works regardless of the underlying AI.</p>
+                        <p className="text-sm text-gray-600">OpenClaw works with any language model. The AOS governance skill governs the actions, not the model -  proving the architecture works regardless of the underlying AI.</p>
                     </div>
                     <div className="p-5 rounded-xl border border-gray-200">
                         <div className="font-bold text-sm mb-2">📅 Priority Timestamp</div>
-                        <p className="text-sm text-gray-600">Published February 1, 2026 — two weeks before the OpenClaw acquisition announcement. Git timestamps are immutable and independently verifiable.</p>
+                        <p className="text-sm text-gray-600">Published February 1, 2026 -  two weeks before the OpenClaw acquisition announcement. Git timestamps are immutable and independently verifiable.</p>
                     </div>
                     <div className="p-5 rounded-xl border border-gray-200">
                         <div className="font-bold text-sm mb-2">🔓 Open Source Commitment</div>
-                        <p className="text-sm text-gray-600">The entire reference implementation is publicly available under the AOS Humanitarian License. The code, the constitution, the signing tools — all open for inspection.</p>
+                        <p className="text-sm text-gray-600">The entire reference implementation is publicly available under the AOS Humanitarian License. The code, the constitution, the signing tools -  all open for inspection.</p>
                     </div>
                 </div>
             </section>

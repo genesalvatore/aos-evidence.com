@@ -13,7 +13,7 @@ export default function DocumentLayout({ title, children }: DocumentLayoutProps)
 
     useEffect(() => {
         window.scrollTo(0, 0);
-        document.title = `${title} — AOS Evidence Repository`;
+        document.title = `${title} -  AOS Evidence Repository`;
     }, [title, location.pathname]);
 
     return (

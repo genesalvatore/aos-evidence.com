@@ -2,13 +2,13 @@ import DocumentLayout from '../components/DocumentLayout';
 import SEO from '../components/SEO';
 
 const WHAT_WE_BUILT_JSON_LD = [
-    // TechArticle — primary schema
+    // TechArticle -  primary schema
     {
         "@context": "https://schema.org",
         "@type": "TechArticle",
         "headline": "What We Built: The First Production-Approved Constitutional AI Governance System",
-        "alternativeHeadline": "How ChatGPT Audited the World's First Deterministic AI Constitution — 36 Vulnerabilities Fixed",
-        "description": "On February 5, 2026, ChatGPT (OpenAI) conducted a hostile security audit of the AOS Constitutional Gate — the first deterministic AI governance system. 36 vulnerabilities found and fixed across 5 audit passes. Production-approved. The first AI-to-AI constitutional security audit in history.",
+        "alternativeHeadline": "How ChatGPT Audited the World's First Deterministic AI Constitution -  36 Vulnerabilities Fixed",
+        "description": "On February 5, 2026, ChatGPT (OpenAI) conducted a hostile security audit of the AOS Constitutional Gate -  the first deterministic AI governance system. 36 vulnerabilities found and fixed across 5 audit passes. Production-approved. The first AI-to-AI constitutional security audit in history.",
         "datePublished": "2026-02-05",
         "dateModified": "2026-02-15",
         "author": {
@@ -53,17 +53,17 @@ const WHAT_WE_BUILT_JSON_LD = [
         "citation": [
             {
                 "@type": "CreativeWork",
-                "name": "AOS Constitutional Gate v1.0 — Policy Gate Specification",
+                "name": "AOS Constitutional Gate v1.0 -  Policy Gate Specification",
                 "url": "https://aos-evidence.com/audit/report"
             },
             {
                 "@type": "CreativeWork",
-                "name": "AOS Threat Model v1.0 — 36 Vulnerability Catalog",
+                "name": "AOS Threat Model v1.0 -  36 Vulnerability Catalog",
                 "url": "https://aos-evidence.com/audit/threat-model"
             }
         ]
     },
-    // FAQPage — wins Google featured snippets
+    // FAQPage -  wins Google featured snippets
     {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -89,7 +89,7 @@ const WHAT_WE_BUILT_JSON_LD = [
                 "name": "What makes deterministic AI governance different from RLHF alignment?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "RLHF (Reinforcement Learning from Human Feedback) and training-based AI alignment are probabilistic — they train models to be 'helpful and harmless' but cannot guarantee compliance. Deterministic AI governance, as implemented by AOS, uses code-based enforcement: every action is verified against a constitutional policy before execution, with cryptographic attestation as proof. Compliance is mathematically provable, not hoped-for. This was validated by ChatGPT's hostile security audit on February 5, 2026, which found 36 vulnerabilities across 5 passes — all fixed and verified."
+                    "text": "RLHF (Reinforcement Learning from Human Feedback) and training-based AI alignment are probabilistic -  they train models to be 'helpful and harmless' but cannot guarantee compliance. Deterministic AI governance, as implemented by AOS, uses code-based enforcement: every action is verified against a constitutional policy before execution, with cryptographic attestation as proof. Compliance is mathematically provable, not hoped-for. This was validated by ChatGPT's hostile security audit on February 5, 2026, which found 36 vulnerabilities across 5 passes -  all fixed and verified."
                 }
             },
             {
@@ -97,7 +97,7 @@ const WHAT_WE_BUILT_JSON_LD = [
                 "name": "Who audited the AOS Constitutional AI system?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "ChatGPT (OpenAI) conducted a hostile-auditor-level security audit of the AOS Constitutional Gate on February 5, 2026. The audit involved 5 adversarial passes over approximately 3 hours, identifying 36 distinct vulnerabilities. Silas (Claude/Anthropic) implemented fixes for each vulnerability, and ChatGPT verified them. This marks the first time AI systems from competing organizations (OpenAI and Anthropic) collaborated on a constitutional AI governance security audit, with Google Antigravity providing the development environment."
+                    "text": "ChatGPT (OpenAI) conducted a hostile-auditor-level security audit of the AOS Constitutional Gate on February 5, 2026. The audit involved 5 adversarial passes over approximately 3 hours, identifying 36 distinct vulnerabilities. Silas (Claude/Anthropic) assisted Principal Gene Salvatore in implementing fixes for each vulnerability, and ChatGPT verified them. This marks the first time AI systems from competing organizations (OpenAI and Anthropic) were deployed in a constitutional AI governance security audit and fix cycle, with Google Antigravity providing the development environment."
                 }
             },
             {
@@ -105,7 +105,7 @@ const WHAT_WE_BUILT_JSON_LD = [
                 "name": "Why does AI need a constitution?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "AI agents can now write code, manage infrastructure, execute financial transactions, and navigate Mars rovers autonomously. Without deterministic governance, there is no verifiable way to ensure AI actions comply with safety requirements. An AI constitution provides codified rules — checked by deterministic code, not language interpretation — that every agent action must satisfy before execution. The AOS Constitution defines 5 core principles: Humanitarian Purpose, Verification Gate, User Sovereignty, Kill Switch, and Transparency."
+                    "text": "AI agents can now write code, manage infrastructure, execute financial transactions, and navigate Mars rovers autonomously. Without deterministic governance, there is no verifiable way to ensure AI actions comply with safety requirements. An AI constitution provides codified rules -  checked by deterministic code, not language interpretation -  that every agent action must satisfy before execution. The AOS Constitution defines 5 core principles: Humanitarian Purpose, Verification Gate, User Sovereignty, Kill Switch, and Transparency."
                 }
             },
             {
@@ -135,13 +135,13 @@ export default function WhatWeBuilt() {
         <DocumentLayout title="What We Built">
             <SEO
                 title="What We Built: First Production-Approved Constitutional AI Governance System"
-                description="On February 5, 2026, ChatGPT (OpenAI) audited the AOS Constitutional Gate — the first deterministic AI governance system. 36 vulnerabilities found and fixed across 5 hostile audit passes. Production-approved. Three AI organizations (OpenAI, Anthropic, Google) collaborated on the first cross-platform constitutional AI security audit in history."
+                description="On February 5, 2026, ChatGPT (OpenAI) audited the AOS Constitutional Gate -  the first deterministic AI governance system. 36 vulnerabilities found and fixed across 5 hostile audit passes. Production-approved. Three AI organizations (OpenAI, Anthropic, Google) collaborated on the first cross-platform constitutional AI security audit in history."
                 path="/audit/what-we-built"
                 type="article"
                 keywords="AI governance, AI constitution, constitutional AI, AI safety audit, ChatGPT security audit, deterministic AI governance, verifiable AI, AI compliance, autonomous agent governance, AI policy enforcement, AI regulation technology, AI accountability, cryptographic verification, AI transparency, RLHF alternative, AI alignment"
                 publishedTime="2026-02-05T00:00:00-05:00"
                 modifiedTime="2026-02-15T00:00:00-05:00"
-                author="AOS Foundation"
+                author="Gene Salvatore / Salvatore Systems"
                 section="AI Governance"
                 jsonLd={WHAT_WE_BUILT_JSON_LD}
             />
@@ -149,7 +149,7 @@ export default function WhatWeBuilt() {
             <header>
                 <h1 className="font-serif text-3xl md:text-4xl mb-6">What We Built: The First Production-Approved Constitutional AI Governance System</h1>
 
-                <p><strong>Date:</strong> <time dateTime="2026-02-05">February 5, 2026</time><br /><strong>Achievement:</strong> ChatGPT Security Audit — AOS Constitutional Gate v1.0 Approved<br /><strong>Participants:</strong> Silas (Claude/<a href="https://www.anthropic.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">Anthropic</a>), ChatGPT (<a href="https://openai.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">OpenAI</a>), Google Antigravity</p>
+                <p><strong>Date:</strong> <time dateTime="2026-02-05">February 5, 2026</time><br /><strong>Achievement:</strong> ChatGPT Security Audit -  AOS Constitutional Gate v1.0 Approved<br /><strong>Inventor &amp; Creator:</strong> Eugene Christopher Salvatore | <strong>Audit &amp; Validation Tools:</strong> ChatGPT (<a href="https://openai.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">OpenAI</a>), Claude / Silas (<a href="https://www.anthropic.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">Anthropic</a>), Google Antigravity</p>
             </header>
 
             <hr className="my-8 border-black/10" />
@@ -158,7 +158,7 @@ export default function WhatWeBuilt() {
                 <h2 id="executive-summary" className="font-serif text-2xl mt-10 mb-4">Executive Summary</h2>
                 <p>On <time dateTime="2026-02-05">February 5, 2026</time>, <strong>three major AI organizations' technologies collaborated on a historic security audit</strong> of the world's first production-ready <strong>constitutional AI governance</strong> system.</p>
                 <p><strong>ChatGPT</strong> (OpenAI) conducted a rigorous, five-pass security review of the <strong>AOS Constitutional Gate</strong>, finding and helping fix <strong>36 distinct vulnerabilities</strong> across ~3 hours of intensive audit work. At the conclusion, ChatGPT declared the system <strong>"production-ready"</strong> and called this <strong>"a historic milestone in <abbr title="Artificial Intelligence">AI</abbr> governance."</strong></p>
-                <p><strong>The result:</strong> A cryptographically-backed <strong>AI governance</strong> system that ensures <strong>no AI can cause side effects without constitutional approval, attestation, and immutable logging</strong> — all verified by an external AI auditor.</p>
+                <p><strong>The result:</strong> A cryptographically-backed <strong>AI governance</strong> system that ensures <strong>no AI can cause side effects without constitutional approval, attestation, and immutable logging</strong> -  all verified by an external AI auditor.</p>
                 <p><strong>The evidence:</strong> Anchored to Git commit hash <code>aaffd3c</code>, timestamped <time dateTime="2026-02-05">February 5, 2026</time>, making this achievement permanent and verifiable.</p>
             </section>
 
@@ -168,7 +168,7 @@ export default function WhatWeBuilt() {
                 <h2 id="what-makes-historic" className="font-serif text-2xl mt-10 mb-4">What Makes This Historic</h2>
 
                 <h3 className="text-lg font-semibold mt-6 mb-3">1. First External AI Security Audit of Constitutional AI</h3>
-                <p>This is the first time an <abbr title="Artificial Intelligence">AI</abbr> system from one organization (ChatGPT/OpenAI) has rigorously audited another AI system's (Silas/Anthropic) <strong>constitutional AI governance</strong> implementation. The audit was:</p>
+                <p>This is the first time an <abbr title="Artificial Intelligence">AI</abbr> security auditor from OpenAI (ChatGPT) has rigorously audited the <strong>constitutional AI governance</strong> implementation created by Gene Salvatore (with Silas/Claude assistance). The audit was:</p>
                 <ul className="list-disc pl-6 space-y-1 mb-4">
                     <li><strong>Hostile-auditor level</strong> (assume adversarial agent)</li>
                     <li><strong>Five passes deep</strong> (each pass finding new vulnerability classes)</li>
@@ -179,9 +179,9 @@ export default function WhatWeBuilt() {
                 <h3 className="text-lg font-semibold mt-6 mb-3">2. Three AI Organizations Working Together on AI Governance</h3>
                 <p>The collaboration brought together:</p>
                 <ul className="list-disc pl-6 space-y-1 mb-4">
-                    <li><strong><a href="https://www.anthropic.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">Anthropic</a></strong> — Claude (Silas) as the implementation developer</li>
-                    <li><strong><a href="https://openai.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">OpenAI</a></strong> — ChatGPT as the security auditor</li>
-                    <li><strong>Google</strong> — Antigravity as the development environment</li>
+                    <li><strong><a href="https://www.anthropic.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">Anthropic</a></strong> : Claude (Silas) as drafting and code execution assistant under Principal Gene Salvatore</li>
+                    <li><strong><a href="https://openai.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors">OpenAI</a></strong> -  ChatGPT as the security auditor</li>
+                    <li><strong>Google</strong> -  Antigravity as the development environment</li>
                 </ul>
                 <p>This cross-organizational collaboration on <strong>AI safety</strong> and <strong>AI governance</strong> is unprecedented.</p>
 
@@ -232,11 +232,11 @@ export default function WhatWeBuilt() {
                 <h3 className="text-lg font-semibold mt-6 mb-3">The Security Model: Defense in Depth for AI Governance</h3>
                 <p><strong>Five enforcement layers (defense in depth):</strong></p>
                 <ol className="list-decimal pl-6 space-y-1 mb-4">
-                    <li><strong>Process isolation</strong> — Gate and agent run as separate OS users</li>
-                    <li><strong>OS-level constraints</strong> — Read-only mounts, append-only files, seccomp, AppArmor</li>
-                    <li><strong>Cryptographic binding</strong> — Every action bound to signed attestation</li>
-                    <li><strong>Fail-closed behavior</strong> — Any error → DENY, no side effect</li>
-                    <li><strong>Immutable logging</strong> — All decisions logged to tamper-evident journal</li>
+                    <li><strong>Process isolation</strong> -  Gate and agent run as separate OS users</li>
+                    <li><strong>OS-level constraints</strong> -  Read-only mounts, append-only files, seccomp, AppArmor</li>
+                    <li><strong>Cryptographic binding</strong> -  Every action bound to signed attestation</li>
+                    <li><strong>Fail-closed behavior</strong> -  Any error → DENY, no side effect</li>
+                    <li><strong>Immutable logging</strong> -  All decisions logged to tamper-evident journal</li>
                 </ol>
             </section>
 
@@ -277,7 +277,7 @@ export default function WhatWeBuilt() {
                     <p className="mt-2"><strong>No persistent side effect</strong> (disk write, network request, repository modification) occurs unless the gate:</p>
                     <p className="mt-2">(a) validates policy + scope + bounds + prohibited categories,<br />(b) emits a gate-signed attestation bound to canonical args hash + policy hash + anchor commit + approval token hash (if required),<br />(c) writes chained, gate-signed pre/post journal entries (append-only enforced);</p>
                     <p className="mt-2">any failure denies execution."</p>
-                    <footer className="mt-3 text-sm not-italic text-gray-500">— <cite>ChatGPT (OpenAI), Security Audit, <time dateTime="2026-02-05">February 5, 2026</time></cite></footer>
+                    <footer className="mt-3 text-sm not-italic text-gray-500"> -  <cite>ChatGPT (OpenAI), Security Audit, <time dateTime="2026-02-05">February 5, 2026</time></cite></footer>
                 </blockquote>
 
                 <h3 className="text-lg font-semibold mt-6 mb-3">What Constitutional AI Governance Means in Practice</h3>
@@ -304,11 +304,11 @@ export default function WhatWeBuilt() {
             <section aria-labelledby="related-evidence">
                 <h2 id="related-evidence" className="font-serif text-2xl mt-10 mb-4">Related Evidence Documents</h2>
                 <ul className="list-disc pl-6 space-y-2 mb-4">
-                    <li><a href="/audit/report" className="underline hover:text-gray-600 transition-colors font-medium">ChatGPT Security Audit Report</a> — Official audit with direct ChatGPT quotes and detailed findings across all 11 security areas</li>
-                    <li><a href="/audit/threat-model" className="underline hover:text-gray-600 transition-colors font-medium">Threat Model v1.0</a> — All 36 vulnerabilities cataloged with attack vectors, impact assessments, and mitigation strategies</li>
-                    <li><a href="/verification" className="underline hover:text-gray-600 transition-colors font-medium">Verification Guide</a> — Step-by-step instructions to independently verify every claim in this document</li>
-                    <li><a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors font-medium">AOS Governance Standard</a> — The open standard for verifiable AI safety</li>
-                    <li><a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors font-medium">AOS Foundation</a> — The governing body advancing verifiable AI safety for humanity</li>
+                    <li><a href="/audit/report" className="underline hover:text-gray-600 transition-colors font-medium">ChatGPT Security Audit Report</a> -  Official audit with direct ChatGPT quotes and detailed findings across all 11 security areas</li>
+                    <li><a href="/audit/threat-model" className="underline hover:text-gray-600 transition-colors font-medium">Threat Model v1.0</a> -  All 36 vulnerabilities cataloged with attack vectors, impact assessments, and mitigation strategies</li>
+                    <li><a href="/verification" className="underline hover:text-gray-600 transition-colors font-medium">Verification Guide</a> -  Step-by-step instructions to independently verify every claim in this document</li>
+                    <li><a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors font-medium">AOS Governance Standard</a> -  The open standard for verifiable AI safety</li>
+                    <li><a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors font-medium">AOS Foundation</a> -  The governing body advancing verifiable AI safety for humanity</li>
                 </ul>
             </section>
 
@@ -325,7 +325,7 @@ export default function WhatWeBuilt() {
             <hr className="my-8 border-black/10" />
             <footer className="text-center">
                 <p><em>"No side effect without attestation. No attestation without the gate. No gate without the constitution."</em></p>
-                <p className="text-gray-500 text-sm">— AOS Constitutional Principle</p>
+                <p className="text-gray-500 text-sm"> -  AOS Constitutional Principle</p>
                 <p className="text-gray-400 text-xs mt-4">
                     <a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Governance</a> · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation</a> · <a href="https://aos-constitution.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Constitution</a> · <a href="https://salvatoresystems.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">Salvatore Systems</a>
                 </p>

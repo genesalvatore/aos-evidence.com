@@ -116,7 +116,7 @@ export default function DocumentSlider() {
                     <div className="text-xs font-mono uppercase tracking-wider text-gray-400">Evidence Documents</div>
                     <h2 className="font-serif text-4xl md:text-5xl">Evidence Archive</h2>
                     <p className="text-lg text-gray-500 max-w-2xl mx-auto">
-                        Complete, verifiable documentation — Security audits, architectural reviews, and governance records
+                        Complete, verifiable documentation -  Security audits, architectural reviews, and governance records
                     </p>
                 </div>
 

@@ -29,8 +29,8 @@ export default function SEO({
     jsonLd,
 }: SEOProps) {
     const fullTitle = title
-        ? `${title} — ${SITE_NAME}`
-        : `${SITE_NAME} — Verifiable AI Safety Documentation`;
+        ? `${title} -  ${SITE_NAME}`
+        : `${SITE_NAME} -  Verifiable AI Safety Documentation`;
     const url = `${BASE_URL}${path}`;
 
     const jsonLdScripts = jsonLd

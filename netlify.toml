@@ -28,7 +28,7 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Don't cache HTML — ensure crawlers/bots always get latest content
+# Don't cache HTML -  ensure crawlers/bots always get latest content
 [[headers]]
   for = "/*.html"
   [headers.values]

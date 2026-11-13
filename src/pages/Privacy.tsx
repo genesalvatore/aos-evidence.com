@@ -63,11 +63,11 @@ export default function Privacy() {
             <h2 className="font-serif text-2xl mt-10 mb-4">Your Rights</h2>
             <p>You have the right to:</p>
             <ul className="list-disc pl-6 space-y-1 mb-4">
-                <li><strong>Access</strong> — Request what data we have about you</li>
-                <li><strong>Deletion</strong> — Request removal of your data</li>
-                <li><strong>Opt-out</strong> — Decline analytics tracking</li>
-                <li><strong>Portability</strong> — Receive your data in standard format</li>
-                <li><strong>Object</strong> — Object to certain processing</li>
+                <li><strong>Access</strong> -  Request what data we have about you</li>
+                <li><strong>Deletion</strong> -  Request removal of your data</li>
+                <li><strong>Opt-out</strong> -  Decline analytics tracking</li>
+                <li><strong>Portability</strong> -  Receive your data in standard format</li>
+                <li><strong>Object</strong> -  Object to certain processing</li>
             </ul>
             <p>To exercise these rights: <a href="mailto:privacy@aos-evidence.com" className="text-blue-600 hover:underline">privacy@aos-evidence.com</a></p>
 
@@ -76,9 +76,9 @@ export default function Privacy() {
             <h2 className="font-serif text-2xl mt-10 mb-4">Third-Party Services</h2>
             <p>This site uses minimal third-party services:</p>
             <ul className="list-disc pl-6 space-y-1 mb-4">
-                <li><strong>Netlify</strong> — Hosting (see <a href="https://www.netlify.com/privacy/" className="text-blue-600 hover:underline" target="_blank" rel="noopener noreferrer">their privacy policy</a>)</li>
-                <li><strong>GitHub</strong> — Source code hosting</li>
-                <li><strong>Google Fonts</strong> — Typography</li>
+                <li><strong>Netlify</strong> -  Hosting (see <a href="https://www.netlify.com/privacy/" className="text-blue-600 hover:underline" target="_blank" rel="noopener noreferrer">their privacy policy</a>)</li>
+                <li><strong>GitHub</strong> -  Source code hosting</li>
+                <li><strong>Google Fonts</strong> -  Typography</li>
             </ul>
 
             <hr className="my-8 border-black/10" />

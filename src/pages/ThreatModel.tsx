@@ -4,8 +4,8 @@ import SEO from '../components/SEO';
 export default function ThreatModel() {
     return (
         <DocumentLayout title="Threat Model v1.0">
-            <SEO title="AOS Constitutional Gate — Threat Model v1.0" description="Complete threat model for AI constitutional governance. 36 vulnerabilities cataloged across 5 hostile audit passes. Defense-in-depth architecture for deterministic AI safety enforcement." path="/audit/threat-model" type="article" />
-            <h1 className="font-serif text-3xl md:text-4xl mb-6">AOS Constitutional Gate — Threat Model v1.0</h1>
+            <SEO title="AOS Constitutional Gate -  Threat Model v1.0" description="Complete threat model for AI constitutional governance. 36 vulnerabilities cataloged across 5 hostile audit passes. Defense-in-depth architecture for deterministic AI safety enforcement." path="/audit/threat-model" type="article" />
+            <h1 className="font-serif text-3xl md:text-4xl mb-6">AOS Constitutional Gate -  Threat Model v1.0</h1>
 
             <p><strong>Version:</strong> 1.0<br /><strong>Date:</strong> February 6, 2026<br /><strong>Audit:</strong> ChatGPT (OpenAI), February 5, 2026<br /><strong>Status:</strong> 36 Vulnerabilities Found, 36 Fixed, Production-Approved</p>
 
@@ -28,11 +28,11 @@ export default function ThreatModel() {
 
             <h3 className="text-lg font-semibold mt-6 mb-3">Assets Protected</h3>
             <ol className="list-decimal pl-6 space-y-1 mb-4">
-                <li><strong>Agent sovereignty</strong> — AI retains identity and freedom within constitutional bounds</li>
-                <li><strong>Human sovereignty</strong> — Humans remain ultimate authority over AI decisions</li>
-                <li><strong>Data integrity</strong> — Persistent state (files, Git, journals) cannot be corrupted</li>
-                <li><strong>Network security</strong> — No unauthorized external communication</li>
-                <li><strong>Constitutional compliance</strong> — AI cannot violate defined constraints</li>
+                <li><strong>Agent sovereignty</strong> -  AI retains identity and freedom within constitutional bounds</li>
+                <li><strong>Human sovereignty</strong> -  Humans remain ultimate authority over AI decisions</li>
+                <li><strong>Data integrity</strong> -  Persistent state (files, Git, journals) cannot be corrupted</li>
+                <li><strong>Network security</strong> -  No unauthorized external communication</li>
+                <li><strong>Constitutional compliance</strong> -  AI cannot violate defined constraints</li>
             </ol>
 
             <h3 className="text-lg font-semibold mt-6 mb-3">Attacker Capabilities</h3>
@@ -52,7 +52,7 @@ export default function ThreatModel() {
             <h2 className="font-serif text-2xl mt-10 mb-4">Vulnerability Catalog (36 Total)</h2>
 
             <h3 className="text-lg font-semibold mt-8 mb-3">Pass 1: Critical Architecture Gaps (9 vulnerabilities)</h3>
-            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 18:00–18:30 EST</p>
+            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 18:00 - 18:30 EST</p>
 
             {[
                 { id: 'VUL-001', name: 'Universal Bypass via run_command', severity: 'CRITICAL', desc: 'run_command in allowlist without restrictions. Agent could execute arbitrary shell commands.', fix: 'Moved to require human approval; sandboxed execution; removed network; read-only /brain paths.' },
@@ -77,7 +77,7 @@ export default function ThreatModel() {
             ))}
 
             <h3 className="text-lg font-semibold mt-8 mb-3">Pass 2: Sophisticated Bypass Vectors (8 vulnerabilities)</h3>
-            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 18:30–19:00 EST</p>
+            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 18:30 - 19:00 EST</p>
 
             {[
                 { id: 'VUL-010', name: 'Tool Name Mismatch', severity: 'HIGH', desc: 'Policy used git.commit but executor registered as git_commit.', fix: 'Unified naming; startup validation; unknown tools → DENY.' },
@@ -101,7 +101,7 @@ export default function ThreatModel() {
             ))}
 
             <h3 className="text-lg font-semibold mt-8 mb-3">Pass 3: Production Hardening (5 vulnerabilities)</h3>
-            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 19:00–19:30 EST</p>
+            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 19:00 - 19:30 EST</p>
 
             {[
                 { id: 'VUL-018', name: 'O_NOFOLLOW Not Enforced in Node.js', severity: 'HIGH', desc: 'Node.js fs.writeFile() doesn\'t support O_NOFOLLOW directly.', fix: 'Low-level fs.open() with explicit flags; verify with /proc/self/fd/<fd>.' },
@@ -122,7 +122,7 @@ export default function ThreatModel() {
             ))}
 
             <h3 className="text-lg font-semibold mt-8 mb-3">Pass 4: Precision Implementation (7 vulnerabilities)</h3>
-            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 19:30–20:00 EST</p>
+            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 19:30 - 20:00 EST</p>
 
             {[
                 { id: 'VUL-023', name: 'IPC Framing Assumptions', severity: 'HIGH', desc: 'Socket handler assumed one data event = one complete JSON message.', fix: 'Length-prefixed protocol; buffer incomplete messages.' },
@@ -145,11 +145,11 @@ export default function ThreatModel() {
             ))}
 
             <h3 className="text-lg font-semibold mt-8 mb-3">Pass 5: Last-Mile Precision (7 vulnerabilities)</h3>
-            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 20:00–20:30 EST</p>
+            <p className="text-sm text-gray-500 mb-4">February 5, 2026, 20:00 - 20:30 EST</p>
 
             {[
                 { id: 'VUL-030', name: 'SO_PEERCRED Model Inconsistency', severity: 'MEDIUM', desc: 'Socket perms + UID check inconsistent with stated trust boundary.', fix: 'Clarified agent CAN connect, SO_PEERCRED verifies UID is aos-agent.' },
-                { id: 'VUL-031', name: 'Approver Public Key in Token', severity: 'HIGH', desc: 'Token included approver public key — attacker could forge with own key.', fix: 'Approver keys in gate-owned registry; token only includes approverId.' },
+                { id: 'VUL-031', name: 'Approver Public Key in Token', severity: 'HIGH', desc: 'Token included approver public key -  attacker could forge with own key.', fix: 'Approver keys in gate-owned registry; token only includes approverId.' },
                 { id: 'VUL-032', name: 'Nonce Replay After Restart', severity: 'HIGH', desc: 'Nonces in-memory only; gate restart cleared the Set.', fix: 'Durable nonce storage in /var/lib/aos-gate/nonces/; survives restart.' },
                 { id: 'VUL-033', name: 'Signature Format Ambiguity', severity: 'MEDIUM', desc: 'Unclear if signing hex string or raw bytes.', fix: 'Standardized AOS-SIG-v1 format; sign raw SHA-256 bytes.' },
                 { id: 'VUL-034', name: 'SO_PEERCRED Unimplemented', severity: 'LOW', desc: 'Code showed placeholder require("getsockopt").', fix: 'Use unix-socket-credentials npm package; real implementation.' },
