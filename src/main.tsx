@@ -1,5 +1,5 @@
 import { StrictMode } from 'react'
-import { createRoot, hydrateRoot } from 'react-dom/client'
+import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 
@@ -10,10 +10,7 @@ const app = (
   </StrictMode>
 );
 
-// If pre-rendered content exists, hydrate (attach events without re-rendering).
-// Otherwise (dev mode), do a full render.
-if (container.hasChildNodes()) {
-  hydrateRoot(container, app);
-} else {
-  createRoot(container).render(app);
-}
+// Static SEO HTML is injected into #root by inject-seo.js for crawlers;
+// clear and mount client React tree cleanly to avoid React #418 hydration mismatch.
+container.replaceChildren();
+createRoot(container).render(app);
