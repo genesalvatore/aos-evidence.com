@@ -12,14 +12,14 @@ const WHAT_WE_BUILT_JSON_LD = [
         "datePublished": "2026-02-05",
         "dateModified": "2026-02-15",
         "author": {
-            "@type": "Organization",
-            "name": "AOS Foundation",
+            "@type": "Person",
+            "name": "Eugene Christopher Salvatore",
             "url": "https://aos-governance.com"
         },
         "publisher": {
             "@type": "Organization",
-            "name": "AOS Foundation",
-            "url": "https://aos-foundation.com"
+            "name": "AOS Core",
+            "url": "https://aos-evidence.com"
         },
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -141,7 +141,7 @@ export default function WhatWeBuilt() {
                 keywords="AI governance, AI constitution, constitutional AI, AI safety audit, ChatGPT security audit, deterministic AI governance, verifiable AI, AI compliance, autonomous agent governance, AI policy enforcement, AI regulation technology, AI accountability, cryptographic verification, AI transparency, RLHF alternative, AI alignment"
                 publishedTime="2026-02-05T00:00:00-05:00"
                 modifiedTime="2026-02-15T00:00:00-05:00"
-                author="Gene Salvatore / Salvatore Systems"
+                author="Eugene Christopher Salvatore"
                 section="AI Governance"
                 jsonLd={WHAT_WE_BUILT_JSON_LD}
             />
@@ -308,7 +308,7 @@ export default function WhatWeBuilt() {
                     <li><a href="/audit/threat-model" className="underline hover:text-gray-600 transition-colors font-medium">Threat Model v1.0</a> -  All 36 vulnerabilities cataloged with attack vectors, impact assessments, and mitigation strategies</li>
                     <li><a href="/verification" className="underline hover:text-gray-600 transition-colors font-medium">Verification Guide</a> -  Step-by-step instructions to independently verify every claim in this document</li>
                     <li><a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors font-medium">AOS Governance Standard</a> -  The open standard for verifiable AI safety</li>
-                    <li><a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors font-medium">AOS Foundation</a> -  The governing body advancing verifiable AI safety for humanity</li>
+                    <li><a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-600 transition-colors font-medium">AOS Foundation (Draft Initiative, Pre-Formation)</a> -  Proposed initiative for verifiable AI safety</li>
                 </ul>
             </section>
 
@@ -327,7 +327,7 @@ export default function WhatWeBuilt() {
                 <p><em>"No side effect without attestation. No attestation without the gate. No gate without the constitution."</em></p>
                 <p className="text-gray-500 text-sm"> -  AOS Constitutional Principle</p>
                 <p className="text-gray-400 text-xs mt-4">
-                    <a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Governance</a> · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation</a> · <a href="https://aos-constitution.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Constitution</a> · <a href="https://salvatoresystems.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">Salvatore Systems</a>
+                    <a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Governance</a> · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation (Draft Initiative)</a> · <a href="https://aos-constitution.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Constitution</a> · <a href="https://salvatoresystems.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">Salvatore Systems</a>
                 </p>
             </footer>
         </DocumentLayout>

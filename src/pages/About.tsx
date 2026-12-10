@@ -4,7 +4,7 @@ import SEO from '../components/SEO';
 export default function About() {
     return (
         <DocumentLayout title="About AOS">
-            <SEO title="About AOS -  Constitutional AI Governance" description="AOS (Agent Operating System) provides deterministic constitutional governance for AI. Founded by Gene Salvatore. 143 patent portfolio. Verifiable, transparent, production-ready AI safety." path="/about" />
+            <SEO title="About AOS -  Constitutional AI Governance" description="AOS (Agent Operating System) provides deterministic constitutional governance for AI. Created by Eugene Christopher Salvatore. 4 Core Computing Utility Clusters (80 Claims, 34 Priority Provisionals, Patent Pending)." path="/about" />
             <h1 className="font-serif text-3xl md:text-4xl mb-6">About the AOS Evidence Repository</h1>
 
             <p>This repository exists to provide <strong>transparent, verifiable evidence</strong> of the AOS project's technical achievements, governance model, and intellectual property timeline.</p>
@@ -50,9 +50,9 @@ export default function About() {
 
             <h2 className="font-serif text-2xl mt-10 mb-4">The Team</h2>
 
-            <h3 className="text-lg font-semibold mt-6 mb-3">Gene Salvatore</h3>
-            <p><strong>Founder & Human Sovereign</strong></p>
-            <p>Connecticut-based technologist and inventor. Creator of AOS and the Constitutional Governance framework. Consolidated Omnibus Patent Portfolio of 80 claims consolidating 45 priority filings (January 10-11, 2026 priority date).</p>
+            <h3 className="text-lg font-semibold mt-6 mb-3">Eugene Christopher Salvatore</h3>
+            <p><strong>Sole Inventor &amp; Human Sovereign (AOS Core)</strong></p>
+            <p>Connecticut-based technologist and sole inventor. Creator of AOS and the Constitutional Governance framework: 4 Core Computing Utility Clusters (80 Claims, 34 Priority Provisionals, Patent Pending; earliest priority January 10, 2026).</p>
 
             <h3 className="text-lg font-semibold mt-6 mb-3">The AOS Agent Fleet</h3>
             <p>AI subagents assisting Principal Gene Salvatore under strict constitutional governance:</p>

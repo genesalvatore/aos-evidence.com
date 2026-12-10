@@ -12,7 +12,7 @@ export const NAV_LINKS = {
     ecosystem: [
         { label: 'Constitution', url: 'https://aos-constitution.com' },
         { label: 'Governance', url: 'https://aos-governance.com' },
-        { label: 'Foundation', url: 'https://aos-foundation.com' },
+        { label: 'Foundation (Draft)', url: 'https://aos-foundation.com' },
     ],
     github: 'https://github.com/genesalvatore/aos-evidence.com',
 } as const;
@@ -39,7 +39,7 @@ export const FOOTER_LINKS = {
 export const ECOSYSTEM_SITES = [
     { icon: '📜', title: 'Constitution', desc: 'Constitutional AI framework', url: 'https://aos-constitution.com' },
     { icon: '⚖️', title: 'Governance', desc: 'Verifiable governance standard', url: 'https://aos-governance.com' },
-    { icon: '🏛️', title: 'Foundation', desc: 'Verifiable AI safety for humanity', url: 'https://aos-foundation.com' },
+    { icon: '🏛️', title: 'Foundation', desc: 'Draft Initiative (Pre-Formation)', url: 'https://aos-foundation.com' },
     { icon: '✓', title: 'License Checker', desc: 'Real-time compliance', url: 'https://aos-license-checker.com' },
     { icon: '📚', title: 'Git Legacy', desc: 'Multi-generational archives', url: 'https://git-legacy.com' },
     { icon: '🏕️', title: 'Community', desc: 'Cathedral Network gathering', url: 'https://git-iscommunity.com' },

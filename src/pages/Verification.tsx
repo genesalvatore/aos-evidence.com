@@ -51,7 +51,7 @@ git diff <first-commit>..<latest-commit> -- <filename>`}</code></pre>
             <p><strong>What to check:</strong></p>
             <ul className="list-disc pl-6 space-y-1 mb-4">
                 <li><strong>Industry announcements</strong> -  Compare our commit dates to public announcements</li>
-                <li><strong>Patent filings</strong> -  Verify our provisional patent dates (filed January 10, 2026)</li>
+                <li><strong>Patent filings</strong> -  Verify our USPTO priority provisional dates (earliest priority January 10, 2026; 4 Core Computing Utility Clusters, 80 Claims, 34 Priority Provisionals, Patent Pending)</li>
                 <li><strong>GitHub API</strong> -  Use GitHub's API to independently verify push timestamps</li>
                 <li><strong>Web archives</strong> -  Check Wayback Machine for our public pages</li>
             </ul>

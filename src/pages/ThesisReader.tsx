@@ -279,7 +279,7 @@ export default function ThesisReader() {
                         <Link to="/evidence/architectural-review" className="underline hover:text-gray-600 transition-colors font-medium">← Back to Review Summary</Link>
                     </p>
                     <p className="text-gray-400 text-xs mt-4">
-                        Review conducted March 11, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation</a>
+                        Review conducted March 11, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation (Draft Initiative)</a>
                     </p>
                 </div>
             </footer>

@@ -344,7 +344,7 @@ export default function ArchitecturalReview() {
                         <Link to="/" className="underline hover:text-gray-600 transition-colors font-medium">← Back to Evidence Repository</Link>
                     </p>
                     <p className="text-gray-400 text-xs mt-4">
-                        Review conducted March 11, 2026 · Evidence record published March 12, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation</a>
+                        Review conducted March 11, 2026 · Evidence record published March 12, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation (Draft Initiative)</a>
                     </p>
                 </div>
             </footer>

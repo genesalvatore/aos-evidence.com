@@ -42,7 +42,7 @@ export default function DocumentLayout({ title, children }: DocumentLayoutProps)
                         <div className="w-px h-4 bg-black/15 mx-1" />
                         <a href="https://aos-constitution.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Constitution</a>
                         <a href="https://aos-governance.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Governance</a>
-                        <a href="https://aos-foundation.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Foundation</a>
+                        <a href="https://aos-foundation.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Foundation (Draft)</a>
                         <a href="https://aos-gate.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Gate</a>
 
                         <SitemapDropdown />
@@ -72,7 +72,7 @@ export default function DocumentLayout({ title, children }: DocumentLayoutProps)
                                 <div className="grid grid-cols-2 gap-2">
                                     <a href="https://aos-governance.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Governance</a>
                                     <a href="https://aos-evidence.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Evidence</a>
-                                    <a href="https://aos-foundation.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Foundation</a>
+                                    <a href="https://aos-foundation.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Foundation (Draft)</a>
                                     <a href="https://aos-patents.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Patents</a>
                                     <a href="https://aos-gate.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Gate</a>
                                     <a href="https://aos-constitution.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors col-span-2">Constitution</a>
@@ -100,7 +100,7 @@ export default function DocumentLayout({ title, children }: DocumentLayoutProps)
                     <div className="grid md:grid-cols-3 gap-12 mb-12">
                         <div>
                             <p className="font-serif text-xl mb-3">AOS Evidence</p>
-                            <p className="text-sm text-gray-500 leading-relaxed">Official evidence repository for the AOS Foundation. All materials published under verifiable cryptographic anchors.</p>
+                            <p className="text-sm text-gray-500 leading-relaxed">Official public evidence repository maintained by AOS Core / Eugene Christopher Salvatore. All materials published under verifiable cryptographic anchors.</p>
                         </div>
                         <div>
                             <p className="text-xs font-mono uppercase tracking-wider text-gray-400 mb-4">Documentation</p>
@@ -120,7 +120,7 @@ export default function DocumentLayout({ title, children }: DocumentLayoutProps)
                         </div>
                     </div>
                     <div className="pt-6 border-t border-black/5 flex flex-wrap justify-between gap-4 text-xs text-gray-400">
-                        <span>© 2026 AOS Foundation · CC BY 4.0</span>
+                        <span>© 2026 Eugene Christopher Salvatore (AOS Core) · CC BY 4.0</span>
                         <span>Last updated: February 16, 2026</span>
                     </div>
                 </div>

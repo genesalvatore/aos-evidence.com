@@ -13,9 +13,9 @@ const PRIMER_JSON_LD = [
         "inLanguage": "en-US",
         "description": "An accessible educational primer on constitutional AI governance. Learn the core concepts behind deterministic AI safety, threat models, and how AOS enforces rules with code instead of hoping they hold through training.",
         "author": {
-            "@type": "Organization",
-            "name": "AOS Foundation",
-            "url": "https://aos-foundation.com"
+            "@type": "Person",
+            "name": "Eugene Christopher Salvatore",
+            "url": "https://aos-evidence.com"
         },
         "publisher": {
             "@type": "Organization",
@@ -90,7 +90,7 @@ export default function UnderstandingConstitutionalAI() {
                 keywords="constitutional AI, AI governance, AI safety, deterministic enforcement, policy gate, RLHF, jailbreaking, AI alignment, AI ethics, beginner guide"
                 publishedTime="2026-02-15T00:00:00-05:00"
                 modifiedTime="2026-02-15T00:00:00-05:00"
-                author="AOS Foundation"
+                author="Eugene Christopher Salvatore"
                 section="Educational Resources"
                 jsonLd={PRIMER_JSON_LD}
             />
@@ -418,7 +418,7 @@ export default function UnderstandingConstitutionalAI() {
                         },
                         {
                             title: 'Patent-Protected, Not Just Licensed',
-                            desc: 'AOS has 143 provisional patent filings covering the governance framework. This means the enforcement mechanisms have IP protection, not just the code.',
+                            desc: 'AOS is covered by 4 Core Computing Utility Clusters (80 Claims, 34 Priority Provisionals, Patent Pending) under sole inventor Eugene Christopher Salvatore. This means the enforcement mechanisms have pending patent protection, not just the code.',
                         },
                         {
                             title: 'Already Integrated with Agentic Platforms',
@@ -509,7 +509,7 @@ export default function UnderstandingConstitutionalAI() {
                         <Link to="/" className="underline hover:text-gray-600 transition-colors font-medium">← Back to Evidence Repository</Link>
                     </p>
                     <p className="text-gray-400 text-xs mt-4">
-                        Published February 15, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation</a> · <a href="https://aos-constitution.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Constitution</a>
+                        Published February 15, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation (Draft Initiative)</a> · <a href="https://aos-constitution.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Constitution</a>
                     </p>
                 </div>
             </footer>

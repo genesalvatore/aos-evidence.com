@@ -104,7 +104,7 @@ export default function HomePage() {
                         <div className="w-px h-4 bg-black/15 mx-1" />
                         <a href="https://aos-constitution.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Constitution</a>
                         <a href="https://aos-governance.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Governance</a>
-                        <a href="https://aos-foundation.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Foundation</a>
+                        <a href="https://aos-foundation.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Foundation (Draft)</a>
                         <a href="https://aos-patents.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Patents</a>
                         <a href="https://aos-gate.com" className="text-gray-400 hover:text-black transition-colors text-xs font-mono uppercase tracking-wider">Gate</a>
 
@@ -159,7 +159,7 @@ export default function HomePage() {
                                 <div className="grid grid-cols-2 gap-2">
                                     <a href="https://aos-governance.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Governance</a>
                                     <a href="https://aos-evidence.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Evidence</a>
-                                    <a href="https://aos-foundation.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Foundation</a>
+                                    <a href="https://aos-foundation.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Foundation (Draft)</a>
                                     <a href="https://aos-patents.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Patents</a>
                                     <a href="https://aos-gate.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Gate</a>
                                     <a href="https://aos-constitution.com" onClick={() => setMobileMenuOpen(false)} className="block py-2.5 px-3 text-sm font-medium text-gray-600 hover:text-black hover:bg-black/5 rounded-lg transition-colors">Constitution</a>
@@ -380,7 +380,7 @@ export default function HomePage() {
                         <div className="absolute left-3 top-2 bottom-2 w-px bg-gray-200" />
                         {[
                             { date: 'Dec 31, 2025', title: 'Initial Discovery', desc: 'Deterministic agent state reconstruction protocol invented -  first tamper-evident AI identity verification', highlight: false },
-                            { date: 'Jan 10, 2026', title: 'Patent Applications Filed', desc: 'Provisional patents for constitutional AI governance (AOS-015, AOS-120)', highlight: true },
+                            { date: 'Jan 10, 2026', title: 'Patent Applications Filed', desc: 'Priority provisionals filed for constitutional AI governance (4 Core Computing Utility Clusters, 80 Claims, 34 Priority Provisionals, Patent Pending)', highlight: true },
                             { date: 'Jan 21, 2026', title: 'Industry Convergence', desc: 'Anthropic, OpenAI, Google announce constitutional AI frameworks', highlight: false },
                             { date: 'Feb 1, 2026', title: 'OpenClaw Governance Skill', desc: 'First constitutional governance integration for an open-source agentic platform -  publicly published', highlight: true },
                             { date: 'Feb 5, 2026', title: 'ChatGPT Security Audit', desc: 'First AI-to-AI collaboration, 36 vulnerabilities fixed, production approved', highlight: true },
@@ -397,9 +397,9 @@ export default function HomePage() {
                     </div>
 
                     <div className="mt-16 p-8 rounded-xl border-2 border-black text-center">
-                        <div className="text-4xl md:text-5xl font-bold tracking-tight mb-2">99 Patents</div>
+                        <div className="text-4xl md:text-5xl font-bold tracking-tight mb-2">4 Clusters · 80 Claims</div>
                         <div className="text-gray-500 max-w-lg mx-auto">
-                            AOS filed patents establishing the world's first deterministic AI governance architecture.
+                            4 Core Computing Utility Clusters (80 Claims, 34 Priority Provisionals, Patent Pending) under sole inventor Eugene Christopher Salvatore.
                         </div>
                     </div>
                 </div>
@@ -466,9 +466,9 @@ export default function HomePage() {
                         {[
                             { icon: '📜', title: 'Constitution', desc: 'Constitutional AI framework', url: 'https://aos-constitution.com' },
                             { icon: '⚖️', title: 'Governance', desc: 'Verifiable governance standard', url: 'https://aos-governance.com' },
-                            { icon: '🏛️', title: 'Foundation', desc: 'Verifiable AI safety for humanity', url: 'https://aos-foundation.com' },
+                            { icon: '🏛️', title: 'Foundation', desc: 'Draft Initiative (Pre-Formation)', url: 'https://aos-foundation.com' },
                             { icon: '✓', title: 'License Checker', desc: 'Real-time compliance', url: 'https://aos-license-checker.com' },
-                            { icon: '📋', title: 'Patent Registry', desc: '99 AI governance patents', url: 'https://aos-patents.com' },
+                            { icon: '📋', title: 'Patent Registry', desc: '4 Utility Clusters · 80 Claims (Patent Pending)', url: 'https://aos-patents.com' },
                             { icon: '📚', title: 'Git Legacy', desc: 'Multi-generational archives', url: 'https://git-legacy.com' },
                             { icon: '🏕️', title: 'Community', desc: 'Cathedral Network gathering', url: 'https://git-iscommunity.com' },
                             { icon: '🔍', title: 'HijackRadar', desc: 'Domain security monitoring', url: 'https://hijackradar.com' },
@@ -524,7 +524,7 @@ export default function HomePage() {
 
                     <div className="border-t border-black/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
                         <div className="text-xs text-gray-400">
-                            © 2026 AOS Foundation. Documentation: CC BY 4.0 ·{' '}
+                            © 2026 Eugene Christopher Salvatore (AOS Core). Documentation: CC BY 4.0 ·{' '}
                             <Link to="/privacy" className="hover:text-black transition-colors">Privacy</Link> ·{' '}
                             <Link to="/terms" className="hover:text-black transition-colors">Terms</Link>
                         </div>

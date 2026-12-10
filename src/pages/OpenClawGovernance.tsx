@@ -13,9 +13,9 @@ const OPENCLAW_JSON_LD = [
         "inLanguage": "en-US",
         "description": "Evidence documentation of the AOS Constitutional Governance Skill for OpenClaw -  the first published reference implementation of deterministic constitutional governance for an open-source agentic AI platform.",
         "author": {
-            "@type": "Organization",
-            "name": "AOS Foundation",
-            "url": "https://aos-foundation.com"
+            "@type": "Person",
+            "name": "Eugene Christopher Salvatore",
+            "url": "https://aos-evidence.com"
         },
         "publisher": {
             "@type": "Organization",
@@ -59,7 +59,7 @@ export default function OpenClawGovernance() {
                 keywords="OpenClaw, constitutional governance, agentic AI, AI safety, vendor agnostic, deterministic enforcement, open source"
                 publishedTime="2026-02-01T00:00:00-05:00"
                 modifiedTime="2026-02-16T00:00:00-05:00"
-                author="AOS Foundation"
+                author="Eugene Christopher Salvatore"
                 section="Evidence"
                 jsonLd={OPENCLAW_JSON_LD}
             />
@@ -295,7 +295,7 @@ export default function OpenClawGovernance() {
                         <Link to="/" className="underline hover:text-gray-600 transition-colors font-medium">← Back to Evidence Repository</Link>
                     </p>
                     <p className="text-gray-400 text-xs mt-4">
-                        Published February 1, 2026 · Evidence record updated February 16, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation</a>
+                        Published February 1, 2026 · Evidence record updated February 16, 2026 · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation (Draft Initiative)</a>
                     </p>
                 </div>
             </footer>

@@ -14,13 +14,13 @@ const LICENSE_JSON_LD = [
         "description": "An irrevocable open-source license restricting AI systems to peaceful civilian purposes and humanitarian benefit. 40 prohibited application categories, mandatory copyleft, patent-backed enforcement.",
         "author": {
             "@type": "Person",
-            "name": "Gene Salvatore",
+            "name": "Eugene Christopher Salvatore",
             "url": "https://aos-constitution.com"
         },
         "publisher": {
             "@type": "Organization",
-            "name": "AOS Foundation",
-            "url": "https://aos-foundation.com"
+            "name": "AOS Core",
+            "url": "https://aos-evidence.com"
         },
         "mainEntityOfPage": {
             "@type": "WebPage",
@@ -443,7 +443,7 @@ export default function HumanitarianLicense() {
                         <Link to="/" className="underline hover:text-gray-600 transition-colors font-medium">← Back to Evidence Repository</Link>
                     </p>
                     <p className="text-gray-400 text-xs mt-4">
-                        <a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Governance</a> · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation</a> · <a href="https://aos-constitution.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Constitution</a> · <a href="https://salvatoresystems.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">Salvatore Systems</a>
+                        <a href="https://aos-governance.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Governance</a> · <a href="https://aos-foundation.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Foundation (Draft Initiative)</a> · <a href="https://aos-constitution.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">AOS Constitution</a> · <a href="https://salvatoresystems.com" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">Salvatore Systems</a>
                     </p>
                 </div>
             </footer>

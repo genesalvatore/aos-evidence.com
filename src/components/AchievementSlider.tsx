@@ -50,11 +50,11 @@ const achievements: Achievement[] = [
         title: 'Constitutional AI Patent Applications Filed',
         date: 'January 10, 2026',
         subtitle: 'Establishing Prior Art and Priority',
-        description: <>Filed two provisional patent applications with the USPTO: <strong>AOS-015</strong> (Constitutional Enforcement Layer) and <strong>AOS-120</strong> (Cryptographic Policy Attestation). These filings established <strong>11-day priority</strong> before industry convergence on constitutional AI frameworks.</>,
+        description: <>Filed core USPTO priority provisional applications beginning January 10, 2026, now consolidated into <strong>4 Core Computing Utility Clusters (80 Claims, 34 Priority Provisionals, Patent Pending)</strong> under sole inventor Eugene Christopher Salvatore, establishing <strong>11-day priority</strong> before industry convergence.</>,
         heroStats: [
-            { number: '145', label: 'Patent Applications' },
-            { number: '11', label: 'Days Priority' },
-            { number: '✓', label: 'USPTO Filed' },
+            { number: '80', label: 'Utility Claims' },
+            { number: '34', label: 'Priority Provisionals' },
+            { number: '4', label: 'Core Utility Clusters' },
         ],
         highlights: [
             { title: 'USPTO Timestamped', description: 'Verifiable Jan 10, 2026 filing' },

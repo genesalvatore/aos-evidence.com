@@ -35,7 +35,7 @@ const sitemapSections = [
         links: [
             { label: 'Constitution', href: 'https://aos-constitution.com', desc: 'Constitutional AI framework' },
             { label: 'Governance', href: 'https://aos-governance.com', desc: 'Governance standard' },
-            { label: 'Foundation', href: 'https://aos-foundation.com', desc: 'AI safety for humanity' },
+            { label: 'Foundation', href: 'https://aos-foundation.com', desc: 'Draft Initiative (Pre-Formation)' },
             { label: 'License Checker', href: 'https://aos-license-checker.com', desc: 'Real-time compliance' },
             { label: 'Git Legacy', href: 'https://git-legacy.com', desc: 'Multi-generational archives' },
             { label: 'Community', href: 'https://git-iscommunity.com', desc: 'Cathedral gathering' },

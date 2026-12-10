@@ -33,15 +33,15 @@ const ROUTES = [
           </p>
         </section>
         <section class="mb-12">
-          <h2 class="text-2xl font-serif font-semibold text-gray-900 mb-4">Consolidated Omnibus Patent Portfolio</h2>
+          <h2 class="text-2xl font-serif font-semibold text-gray-900 mb-4">Core Computing Patent-Pending Portfolio</h2>
           <p class="text-gray-700 leading-relaxed mb-4">
-            AOS constitutional governance technology is anchored by four Consolidated Omnibus Utility Patent Families comprising 80 claims and 45 priority filings (priority dates January 10-11, 2026), created by sole human inventor Eugene Christopher Salvatore.
+            AOS constitutional governance technology is anchored by 4 Core Computing Utility Clusters (80 Claims, 34 Priority Provisionals, Patent Pending; earliest priority January 10, 2026), created by sole inventor Eugene Christopher Salvatore.
           </p>
           <ul class="list-disc pl-6 text-gray-700 space-y-2 mb-6">
-            <li><strong>Family A:</strong> Autonomous AI Governance and Deterministic Constitutional Enforcement</li>
-            <li><strong>Family B:</strong> Cryptographic Attestation and Append-Only Journal Verification</li>
-            <li><strong>Family C:</strong> Hostile Capability Sandboxing, Resource Cgroups, and IPC Protocols</li>
-            <li><strong>Family D:</strong> Multi-Agent Policy Arbitration and Failsafe Kill-Switch Architecture</li>
+            <li><strong>NP-01 (Cluster 1):</strong> Git Merkle Agent Substrate</li>
+            <li><strong>NP-02 (Cluster 2):</strong> Deterministic Runtime Policy Gate and Attestation</li>
+            <li><strong>NP-03 (Cluster 3):</strong> Multi-Agent Orchestration and Lazarus Continuity</li>
+            <li><strong>NP-04 (Cluster 4):</strong> AI Email Airlock and Network Security</li>
           </ul>
         </section>
         <section class="mb-12">
@@ -505,7 +505,7 @@ export function runPrerender() {
   // Generate sitemap.xml
   const sitemapUrls = ROUTES.map((r) => `  <url>
     <loc>${BASE_URL}${r.path}</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>${r.path === '/' ? '1.0' : '0.8'}</priority>
   </url>`).join('\n');
